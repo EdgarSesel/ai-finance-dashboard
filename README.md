@@ -66,6 +66,31 @@ The backend exposes a small Smart Goals API under `/goals` that lets users creat
 
 The planner analyzes recent transactions (last 90 days by default) and suggests areas to trim spending to meet your target. Suggestions are persisted on the `Goal` record as JSON. See `backend/app/routers/goals.py` and `backend/app/crud.py` for implementation details.
 
+Recent fixes (what changed)
+---------------------------
+- Fixed plan generation for goals with an End date: the backend now normalizes timezone-aware and naive datetimes so the planner works reliably for dated goals.
+- Frontend robustness: Show/Hide Plan button now works consistently (id type-tolerant comparisons). We added client-side validation (name length, numeric targets), delete confirmation, and smart client-side pagination.
+
+How to test Smart Goals (quick)
+--------------------------------
+1. Start backend (PowerShell):
+
+```powershell
+cd .\backend
+venv .venv  # or create/activate your venv
+# activate your venv then:
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+2. Start frontend and open http://localhost:5173. Use the demo account (demo@local / password) or the Guided Tour to seed demo data.
+3. Visit the Goals page and:
+	- Create a goal (use the date picker for End date if you like)
+	- Click Show Plan to view the generated plan
+	- Contribute and Delete to test CRUD flows
+
+If any plan fails to load, check backend logs for exceptions and ensure the backend was restarted after recent changes.
+
 Developer & testing notes
 -------------------------
 - Backend tests: run `pytest` in `backend/`.
