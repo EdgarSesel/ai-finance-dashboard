@@ -37,6 +37,37 @@ export default {
   register: (email, password) => client.post('/auth/register', { email, password }).then(r => r.data)
 }
 
+// Goals API
+export const getGoals = async () => {
+  try {
+    const r = await client.get('/goals/')
+    return r.data
+  } catch (e) { return [] }
+}
+
+export const createGoal = async (payload) => {
+  try {
+    const r = await client.post('/goals/', payload)
+    return r.data
+  } catch (e) { return { error: e.message } }
+}
+
+export const getGoal = async (id) => {
+  try { const r = await client.get(`/goals/${id}`); return r.data } catch (e) { return null }
+}
+
+export const contributeGoal = async (id, amount) => {
+  try { const r = await client.post(`/goals/${id}/contribute`, { amount }); return r.data } catch (e) { return { error: e.message } }
+}
+
+export const getGoalPlan = async (id) => {
+  try { const r = await client.get(`/goals/${id}/plan`); return r.data } catch (e) { return null }
+}
+
+export const deleteGoal = async (id) => {
+  try { const r = await client.delete(`/goals/${id}`); return r.data } catch (e) { return { error: e.message } }
+}
+
 export const isAdmin = async () => {
   try {
     const t = localStorage.getItem('auth_token')

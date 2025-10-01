@@ -12,6 +12,7 @@ import LoginPage from './pages/LoginPage'
 import RegisterPage from './pages/RegisterPage'
 import AdminPage from './pages/AdminPage'
 import PrivacyPage from './pages/PrivacyPage'
+import GoalsPage from './pages/GoalsPage'
 import { isAdmin } from './api/client'
 import { useNavigate } from 'react-router-dom'
 // legacy Tour modal removed in favor of GuidedTour
@@ -96,6 +97,7 @@ export default function App() {
           {/* Try demo button - seeds demo workspace and opens quick tour */}
           <Button color="secondary" variant="contained" onClick={() => { setTourOpen(true); setTourRun(true) }} sx={{ mr: 2 }}>Try demo</Button>
           <Button color="inherit" component={Link} to="/transactions" data-tour="transactions">Transactions</Button>
+          <Button color="inherit" component={Link} to="/goals">Goals</Button>
           <Button color="inherit" component={Link} to="/accounts">Accounts</Button>
           <Button color="inherit" component={Link} to="/privacy" data-tour="import">Privacy</Button>
           {is_admin && <Button color="inherit" component={Link} to="/admin">Admin</Button>}
@@ -110,6 +112,7 @@ export default function App() {
           <Route path="/transactions" element={<Protected><TransactionsPage /></Protected>} />
           <Route path="/accounts" element={<Protected><AccountsPage /></Protected>} />
           <Route path="/privacy" element={<Protected><PrivacyPage /></Protected>} />
+          <Route path="/goals" element={<Protected><GoalsPage /></Protected>} />
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<React.Suspense fallback={<div>Loading...</div>}><RegisterPage /></React.Suspense>} />
           <Route path="/admin" element={<Protected><AdminPage /></Protected>} />

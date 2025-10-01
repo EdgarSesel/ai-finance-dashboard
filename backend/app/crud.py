@@ -101,15 +101,23 @@ def generate_plan_for_goal(user_email: str, goal_id: int):
 		# months remaining (if end_date provided)
 		months = None
 		if g.end_date:
-			now = datetime.utcnow()
-			delta = g.end_date - now
+			# handle naive vs aware datetimes safely by normalizing to UTC
+			from datetime import datetime, timedelta, timezone
+			now = datetime.now(timezone.utc)
+			end_dt = g.end_date
+			# if end_dt has no tzinfo, assume UTC; otherwise convert to UTC
+			if getattr(end_dt, 'tzinfo', None) is None:
+				end_dt = end_dt.replace(tzinfo=timezone.utc)
+			else:
+				end_dt = end_dt.astimezone(timezone.utc)
+			delta = end_dt - now
 			months = max(1, int(delta.days / 30) if delta.days > 0 else 1)
 
 		monthly_required = remaining / months if months else remaining
 
 		# analyze transactions: pick last 90 days and sum by category_predicted/category_manual
-		from datetime import datetime, timedelta
-		cutoff = datetime.utcnow() - timedelta(days=90)
+		from datetime import datetime, timedelta, timezone
+		cutoff = datetime.now(timezone.utc) - timedelta(days=90)
 		txs = db.query(Transaction).filter(Transaction.transaction_date != None).filter(Transaction.transaction_date >= cutoff).all()
 		# accumulate spending per category (negative amounts are spending)
 		cat_sums = {}

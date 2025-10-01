@@ -149,8 +149,14 @@
       "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T123155Z-91fe85a5.joblib",
       "created_at": "20250929T123155Z",
       "rows": 11
+    },
+    {
+      "version": "categorizer-20251001T072548Z-08c9a53b.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20251001T072548Z-08c9a53b.joblib",
+      "created_at": "20251001T072548Z",
+      "rows": 14
     }
   ],
-  "current_version": "categorizer-20250929T123155Z-91fe85a5.joblib",
-  "last_trained": "20250929T123155Z"
+  "current_version": "categorizer-20251001T072548Z-08c9a53b.joblib",
+  "last_trained": "20251001T072548Z"
 }
