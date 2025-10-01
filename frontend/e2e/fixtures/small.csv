@@ -1,0 +1,3 @@
+merchant,date,amount
+BadRow,2025-01-03,not-a-number
+Good Row,2025-01-04,-12.0

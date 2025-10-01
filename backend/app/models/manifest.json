@@ -1,0 +1,156 @@
+{
+  "versions": [
+    {
+      "version": "categorizer-20250929T085656Z-4cd57dc6.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T085656Z-4cd57dc6.joblib",
+      "created_at": "20250929T085656Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T085742Z-ccc3b789.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T085742Z-ccc3b789.joblib",
+      "created_at": "20250929T085742Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T090821Z-d0a564c6.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T090821Z-d0a564c6.joblib",
+      "created_at": "20250929T090821Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T090841Z-88440906.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T090841Z-88440906.joblib",
+      "created_at": "20250929T090841Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T091338Z-e470cac7.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T091338Z-e470cac7.joblib",
+      "created_at": "20250929T091338Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T091924Z-eb58224d.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T091924Z-eb58224d.joblib",
+      "created_at": "20250929T091924Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T092014Z-0734c251.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T092014Z-0734c251.joblib",
+      "created_at": "20250929T092014Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T092042Z-f696d1b0.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T092042Z-f696d1b0.joblib",
+      "created_at": "20250929T092042Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T093002Z-96635902.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T093002Z-96635902.joblib",
+      "created_at": "20250929T093002Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T093311Z-f64bcb81.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T093311Z-f64bcb81.joblib",
+      "created_at": "20250929T093311Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T093716Z-f8134bc0.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T093716Z-f8134bc0.joblib",
+      "created_at": "20250929T093716Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T095033Z-8cd09684.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T095033Z-8cd09684.joblib",
+      "created_at": "20250929T095033Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T100106Z-48fe46f1.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T100106Z-48fe46f1.joblib",
+      "created_at": "20250929T100106Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T100525Z-197e0e8f.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T100525Z-197e0e8f.joblib",
+      "created_at": "20250929T100525Z",
+      "rows": 12
+    },
+    {
+      "version": "categorizer-20250929T100733Z-5390c207.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T100733Z-5390c207.joblib",
+      "created_at": "20250929T100733Z",
+      "rows": 12
+    },
+    {
+      "version": "categorizer-20250929T100941Z-d792389c.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T100941Z-d792389c.joblib",
+      "created_at": "20250929T100941Z",
+      "rows": 12
+    },
+    {
+      "version": "categorizer-20250929T101441Z-958c4abf.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T101441Z-958c4abf.joblib",
+      "created_at": "20250929T101441Z",
+      "rows": 12
+    },
+    {
+      "version": "categorizer-20250929T114410Z-4908b39f.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T114410Z-4908b39f.joblib",
+      "created_at": "20250929T114410Z",
+      "rows": 10
+    },
+    {
+      "version": "categorizer-20250929T120155Z-f09c441a.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T120155Z-f09c441a.joblib",
+      "created_at": "20250929T120155Z",
+      "rows": 11
+    },
+    {
+      "version": "categorizer-20250929T120655Z-03a72907.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T120655Z-03a72907.joblib",
+      "created_at": "20250929T120655Z",
+      "rows": 11
+    },
+    {
+      "version": "categorizer-20250929T121155Z-0d6cd00f.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T121155Z-0d6cd00f.joblib",
+      "created_at": "20250929T121155Z",
+      "rows": 11
+    },
+    {
+      "version": "categorizer-20250929T121655Z-31362eb3.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T121655Z-31362eb3.joblib",
+      "created_at": "20250929T121655Z",
+      "rows": 11
+    },
+    {
+      "version": "categorizer-20250929T122155Z-89fbbaa8.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T122155Z-89fbbaa8.joblib",
+      "created_at": "20250929T122155Z",
+      "rows": 11
+    },
+    {
+      "version": "categorizer-20250929T122655Z-61d56424.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T122655Z-61d56424.joblib",
+      "created_at": "20250929T122655Z",
+      "rows": 11
+    },
+    {
+      "version": "categorizer-20250929T123155Z-91fe85a5.joblib",
+      "path": "C:\\Users\\edgar\\ai-finance-dashboard\\backend\\app\\ml\\..\\models\\categorizer-20250929T123155Z-91fe85a5.joblib",
+      "created_at": "20250929T123155Z",
+      "rows": 11
+    }
+  ],
+  "current_version": "categorizer-20250929T123155Z-91fe85a5.joblib",
+  "last_trained": "20250929T123155Z"
+}
